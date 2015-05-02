@@ -13,4 +13,4 @@
 
 5. Go to system console http://localhost:4502/system/console/configMgr and check for 'Forward Slash Feature Toggle configuration'. Add comma separate feature list in featurelist field.
 
-6. import com.forwardslash.featuretoggle.Utils. and use Utils.isFeatureAvailable("featurename") to enable / disable feature.
+6. import `com.forwardslash.featuretoggle.Utils`. and use `Utils.isFeatureAvailable("featurename")` to enable / disable feature.
