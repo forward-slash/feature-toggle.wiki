@@ -15,7 +15,7 @@
 
 4. import `com.forwardslash.featuretoggle.Utils`. and use `Utils.isFeatureAvailable("featurename")` to enable / disable feature.
 
-5 To use feature toggle condition in javascript, include feature-toggle component and feature-toggle clientlib.
+5. To use feature toggle condition in javascript, include feature-toggle component and feature-toggle clientlib.
 
 `<cq:include path="feature-toggle" resourceType="/apps/feature-toggle/components/feature-toggle"/>`
 `<cq:includeClientLib js="eb.publish.featuretoggle" />`
